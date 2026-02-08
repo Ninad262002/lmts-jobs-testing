@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMT Jobs | Your Career, Simplified</title>
+    <meta name="description"
+        content="Ultimate job portal and preparation hub for engineers. DSA, Aptitude, Technical and HR prep all in one place.">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <i class="fas fa-rocket"></i>
+            <span>LMT Jobs</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="index.html#jobs">Job Portal</a>
+            <a href="prep-hub.html">Preparation</a>
+            <a href="dsa-sheet.html">DSA Sheet</a>
+            <a href="companies.html">Companies</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <a href="#" class="nav-cta">Get Started</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1 class="fade-in">Master Your Next <br>Career Move.</h1>
+        <p class="fade-in" style="animation-delay: 0.2s;">The all-in-one platform for job hunters and competitive
+            programmers. Prep, Practice, and Get Placed.</p>
+        <div class="hero-btns fade-in" style="animation-delay: 0.4s;">
+            <button class="btn btn-primary">Browse Jobs</button>
+            <button class="btn btn-secondary">Start Preparing</button>
+        </div>
+    </section>
+
+    <section id="jobs" class="container">
+        <h2 class="section-title">Latest Opportunities</h2>
+        <div class="grid">
+            <div class="glass-card job-card">
+                <div class="company">Google</div>
+                <h3>Senior Software Engineer</h3>
+                <div class="job-tags">
+                    <span class="tag">Remote</span>
+                    <span class="tag">Full-time</span>
+                    <span class="tag">$180k+</span>
+                </div>
+                <button class="btn btn-secondary" style="width: 100%;">View Details</button>
+            </div>
+            <div class="glass-card job-card">
+                <div class="company">Meta</div>
+                <h3>Frontend Developer</h3>
+                <div class="job-tags">
+                    <span class="tag">On-site</span>
+                    <span class="tag">High Growth</span>
+                    <span class="tag">$160k+</span>
+                </div>
+                <button class="btn btn-secondary" style="width: 100%;">View Details</button>
+            </div>
+            <div class="glass-card job-card">
+                <div class="company">Amazon</div>
+                <h3>SDE II - AWS</h3>
+                <div class="job-tags">
+                    <span class="tag">Hybrid</span>
+                    <span class="tag">Tier 1</span>
+                    <span class="tag">$190k+</span>
+                </div>
+                <button class="btn btn-secondary" style="width: 100%;">View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="prep" class="container">
+        <h2 class="section-title">Preparation Categories</h2>
+        <div class="grid">
+            <div class="glass-card" style="padding: 2.5rem; text-align: center;">
+                <i class="fas fa-calculator" style="font-size: 3rem; color: var(--primary); margin-bottom: 1.5rem;"></i>
+                <h3>Aptitude</h3>
+                <p style="color: var(--text-muted); margin: 1rem 0;">Quantitative, Logical Reasoning & Verbal ability.
+                </p>
+                <a href="#" class="btn btn-secondary" style="display: inline-block;">Explore</a>
+            </div>
+            <div class="glass-card" style="padding: 2.5rem; text-align: center;">
+                <i class="fas fa-code" style="font-size: 3rem; color: var(--secondary); margin-bottom: 1.5rem;"></i>
+                <h3>Technical</h3>
+                <p style="color: var(--text-muted); margin: 1rem 0;">OS, DBMS, CN, System Design and more.</p>
+                <a href="#" class="btn btn-secondary" style="display: inline-block;">Explore</a>
+            </div>
+            <div class="glass-card" style="padding: 2.5rem; text-align: center;">
+                <i class="fas fa-users" style="font-size: 3rem; color: var(--accent); margin-bottom: 1.5rem;"></i>
+                <h3>HR Prep</h3>
+                <p style="color: var(--text-muted); margin: 1rem 0;">Common interview questions and mock answers.</p>
+                <a href="#" class="btn btn-secondary" style="display: inline-block;">Explore</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="dsa" class="container">
+        <h2 class="section-title">Curated DSA Sheet</h2>
+        <div class="glass-panel" style="padding: 2rem;">
+            <div class="dsa-sheet">
+                <!-- Topic 1 -->
+                <div class="glass-card topic-row">
+                    <div class="topic-header">
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-layer-group" style="color: var(--primary);"></i>
+                            <span style="font-weight: 600; font-size: 1.2rem;">Arrays & Hashing</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 70%;"></div>
+                            </div>
+                            <span style="color: var(--text-muted);">14/20 Problems</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Topic 2 -->
+                <div class="glass-card topic-row">
+                    <div class="topic-header">
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-link" style="color: var(--secondary);"></i>
+                            <span style="font-weight: 600; font-size: 1.2rem;">Linked List</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%;"></div>
+                            </div>
+                            <span style="color: var(--text-muted);">3/10 Problems</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Topic 3 -->
+                <div class="glass-card topic-row">
+                    <div class="topic-header">
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-tree" style="color: var(--accent);"></i>
+                            <span style="font-weight: 600; font-size: 1.2rem;">Trees & Graphs</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 20px;">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 10%;"></div>
+                            </div>
+                            <span style="color: var(--text-muted);">2/25 Problems</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="companies" class="container">
+        <h2 class="section-title">Hiring Patterns</h2>
+        <div class="grid">
+            <div class="glass-card" style="padding: 2rem;">
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 1.5rem;">
+                    <div
+                        style="width: 50px; height: 50px; background: #fff; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                        <i class="fab fa-microsoft" style="color: #00a4ef; font-size: 1.5rem;"></i>
+                    </div>
+                    <h3>Microsoft</h3>
+                </div>
+                <ul style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">
+                    <li><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 8px;"></i> Online
+                        Assessment: 3 Coding Questions</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 8px;"></i> 3-4
+                        Technical Interviews</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 8px;"></i> Focus on
+                        Data Structures & Design</li>
+                </ul>
+                <button class="btn btn-secondary" style="width: 100%;">View Full Syllabus</button>
+            </div>
+            <!-- More companies can be added here -->
+        </div>
+    </section>
+
+    <footer style="padding: 4rem 5% 2rem; border-top: 1px solid var(--glass-border); margin-top: 100px;">
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 3rem;">
+            <div style="max-width: 300px;">
+                <div class="logo" style="margin-bottom: 1rem;">
+                    <i class="fas fa-rocket"></i>
+                    <span>LMT Jobs</span>
+                </div>
+                <p style="color: var(--text-muted);">The most comprehensive platform for tech career preparation. Built
+                    by developers, for developers.</p>
+            </div>
+            <div style="display: flex; gap: 4rem;">
+                <div>
+                    <h4 style="margin-bottom: 1.2rem;">Platform</h4>
+                    <ul style="color: var(--text-muted); display: grid; gap: 0.8rem;">
+                        <li>Jobs</li>
+                        <li>DSA Sheet</li>
+                        <li>Practice</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.2rem;">Company</h4>
+                    <ul style="color: var(--text-muted); display: grid; gap: 0.8rem;">
+                        <li>About</li>
+                        <li>Privacy</li>
+                        <li>Terms</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 4rem; color: var(--text-muted); font-size: 0.9rem;">
+            &copy; 2026 LMT Jobs. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMT Prep Hub | Aptitude, Tech & HR</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .sidebar {
+            width: 280px;
+            position: sticky;
+            top: 100px;
+            height: calc(100vh - 120px);
+            padding: 20px;
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .prep-layout {
+            display: flex;
+            gap: 40px;
+            margin-top: 120px;
+        }
+
+        .sidebar-link {
+            display: block;
+            padding: 12px 20px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+            color: var(--text-muted);
+            transition: var(--transition);
+        }
+
+        .sidebar-link.active {
+            background: rgba(99, 102, 241, 0.1);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .sidebar-link:hover:not(.active) {
+            background: var(--glass);
+            color: var(--text-main);
+        }
+
+        .problem-card {
+            margin-bottom: 20px;
+            padding: 24px;
+        }
+
+        .difficulty {
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+
+        .difficulty.easy {
+            color: #10b981;
+            border: 1px solid #10b981;
+        }
+
+        .difficulty.medium {
+            color: #f59e0b;
+            border: 1px solid #f59e0b;
+        }
+
+        .difficulty.hard {
+            color: #ef4444;
+            border: 1px solid #ef4444;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <i class="fas fa-rocket"></i>
+            <span>LMT Jobs</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#jobs">Job Portal</a>
+            <a href="prep-hub.html" class="active">Preparation</a>
+            <a href="index.html#dsa">DSA Sheet</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <a href="#" class="nav-cta">User Profile</a>
+        </div>
+    </nav>
+
+    <div class="container prep-layout">
+        <aside class="glass-panel sidebar">
+            <h4 style="margin-bottom: 20px; padding-left: 10px; color: var(--text-main);">Prep Hub</h4>
+            <a href="#" class="sidebar-link active" data-target="aptitude">Aptitude</a>
+            <a href="#" class="sidebar-link" data-target="technical">Technical (CS Core)</a>
+            <a href="#" class="sidebar-link" data-target="dsa-notes">DSA Notes</a>
+            <a href="#" class="sidebar-link" data-target="hr">HR Interview</a>
+            <hr style="border: 0; border-top: 1px solid var(--glass-border); margin: 20px 0;">
+            <p style="padding-left: 10px; font-size: 0.8rem; color: var(--text-muted);">TOPICS</p>
+            <a href="#" class="sidebar-link">Percentages</a>
+            <a href="#" class="sidebar-link">Profit & Loss</a>
+            <a href="#" class="sidebar-link">Time & Work</a>
+        </aside>
+
+        <main class="main-content">
+            <div id="content-header" style="margin-bottom: 40px;">
+                <h1 style="font-size: 2.5rem; margin-bottom: 10px;">Aptitude Preparation</h1>
+                <p style="color: var(--text-muted);">Master quantitative aptitude with our comprehensive notes and
+                    practice sets.</p>
+            </div>
+
+            <div class="glass-panel" style="padding: 30px; margin-bottom: 40px;">
+                <h3 style="margin-bottom: 15px;">Quick Notes: Time and Distance</h3>
+                <p style="color: var(--text-muted); margin-bottom: 20px;">Fundamental formula: <strong>Speed = Distance
+                        / Time</strong>. Average speed for same distance at speeds x and y: <strong>2xy /
+                        (x+y)</strong>.</p>
+                <ul style="display: grid; gap: 10px; color: #cbd5e1;">
+                    <li><i class="fas fa-info-circle" style="color: var(--primary);"></i> 1 km/hr = 5/18 m/sec</li>
+                    <li><i class="fas fa-info-circle" style="color: var(--primary);"></i> 1 m/sec = 18/5 km/hr</li>
+                </ul>
+            </div>
+
+            <h3 style="margin-bottom: 25px;">Practice Problems</h3>
+            <div class="glass-card problem-card">
+                <div
+                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                    <div>
+                        <span class="difficulty easy">Easy</span>
+                        <h4 style="margin-top: 8px;">Train Problem I</h4>
+                    </div>
+                    <button class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Solve
+                        Now</button>
+                </div>
+                <p style="color: var(--text-muted);">A train 140 m long is running at 60 km/hr. In how much time will it
+                    pass a platform 260 m long?</p>
+            </div>
+
+            <div class="glass-card problem-card">
+                <div
+                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                    <div>
+                        <span class="difficulty medium">Medium</span>
+                        <h4 style="margin-top: 8px;">Relative Speed Challenge</h4>
+                    </div>
+                    <button class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Solve
+                        Now</button>
+                </div>
+                <p style="color: var(--text-muted);">Two cars start at the same time from A and B and move towards each
+                    other at 40 kmph and 50 kmph...</p>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Simple sidebar switching logic
+        document.querySelectorAll('.sidebar-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                if (e.target.dataset.target) {
+                    document.querySelectorAll('.sidebar-link').forEach(l => l.classList.remove('active'));
+                    e.target.classList.add('active');
+                    // In a real app, we'd load content here
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

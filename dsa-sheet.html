@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMT DSA Sheet | Your Career Prep</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .topic-badges {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .badge-item {
+            padding: 8px 20px;
+            border-radius: 50px;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .badge-item.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .dsa-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 10px;
+        }
+
+        .dsa-table th {
+            text-align: left;
+            padding: 15px 20px;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .dsa-table tr {
+            background: var(--glass);
+            transition: var(--transition);
+        }
+
+        .dsa-table tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .dsa-table td {
+            padding: 20px;
+            border-top: 1px solid var(--glass-border);
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .dsa-table td:first-child {
+            border-left: 1px solid var(--glass-border);
+            border-radius: 12px 0 0 12px;
+        }
+
+        .dsa-table td:last-child {
+            border-right: 1px solid var(--glass-border);
+            border-radius: 0 12px 12px 0;
+        }
+
+        .status-check {
+            width: 24px;
+            height: 24px;
+            border: 2px solid var(--glass-border);
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .status-check.checked {
+            background: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .status-check.checked::after {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            font-size: 0.8rem;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <i class="fas fa-rocket"></i>
+            <span>LMT Jobs</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#jobs">Job Portal</a>
+            <a href="prep-hub.html">Preparation</a>
+            <a href="dsa-sheet.html" class="active">DSA Sheet</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <a href="#" class="nav-cta">User Profile</a>
+        </div>
+    </nav>
+
+    <div class="container" style="margin-top: 120px;">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h1 style="font-size: 3rem; margin-bottom: 15px;">Elite DSA Sheet</h1>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Expertly curated list of 150+
+                problems to ace your interviews at Top Tech Companies.</p>
+        </div>
+
+        <div class="topic-badges">
+            <div class="badge-item active">All Topics</div>
+            <div class="badge-item">Arrays</div>
+            <div class="badge-item">Strings</div>
+            <div class="badge-item">Linked List</div>
+            <div class="badge-item">Binary Trees</div>
+            <div class="badge-item">Recursion</div>
+            <div class="badge-item">Dynamic Programming</div>
+            <div class="badge-item">Graphs</div>
+        </div>
+
+        <table class="dsa-table">
+            <thead>
+                <tr>
+                    <th style="width: 50px;">Status</th>
+                    <th>Problem</th>
+                    <th>Difficulty</th>
+                    <th>Topic</th>
+                    <th style="text-align: right;">Solution</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="status-check checked"></div>
+                    </td>
+                    <td style="font-weight: 600;">Two Sum</td>
+                    <td><span class="difficulty easy" style="font-size: 0.7rem; padding: 2px 6px;">Easy</span></td>
+                    <td style="color: var(--text-muted);">Arrays & Hashing</td>
+                    <td style="text-align: right;"><a href="#" style="color: var(--primary);"><i
+                                class="fas fa-video"></i></a></td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="status-check"></div>
+                    </td>
+                    <td style="font-weight: 600;">Longest Substring Without Repeating Characters</td>
+                    <td><span class="difficulty medium" style="font-size: 0.7rem; padding: 2px 6px;">Medium</span></td>
+                    <td style="color: var(--text-muted);">Sliding Window</td>
+                    <td style="text-align: right;"><a href="#" style="color: var(--primary);"><i
+                                class="fas fa-video"></i></a></td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="status-check"></div>
+                    </td>
+                    <td style="font-weight: 600;">Merge K Sorted Lists</td>
+                    <td><span class="difficulty hard" style="font-size: 0.7rem; padding: 2px 6px;">Hard</span></td>
+                    <td style="color: var(--text-muted);">Linked List</td>
+                    <td style="text-align: right;"><a href="#" style="color: var(--primary);"><i
+                                class="fas fa-video"></i></a></td>
+                </tr>
+                <!-- More rows would go here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        document.querySelectorAll('.status-check').forEach(check => {
+            check.addEventListener('click', () => {
+                check.classList.toggle('checked');
+            });
+        });
+    </script>
+</body>
+
+</html>
